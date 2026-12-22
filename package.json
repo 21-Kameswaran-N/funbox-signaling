@@ -1,0 +1,12 @@
+{
+  "name": "funbox-webrtc-signaling",
+  "version": "1.0.0",
+  "description": "Free-tier WebSocket signaling relay for FunBox Chess & Paper.io WebRTC multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
